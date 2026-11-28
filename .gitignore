@@ -1,0 +1,41 @@
+# Rust
+server/target/
+**/*.rs.bk
+
+# Unity
+client/DeepMirClient/[Ll]ibrary/
+client/DeepMirClient/[Tt]emp/
+client/DeepMirClient/[Oo]bj/
+client/DeepMirClient/[Bb]uild/
+client/DeepMirClient/[Bb]uilds/
+client/DeepMirClient/[Ll]ogs/
+client/DeepMirClient/[Uu]ser[Ss]ettings/
+client/DeepMirClient/MemoryCaptures/
+client/DeepMirClient/Recordings/
+client/DeepMirClient/*.csproj
+client/DeepMirClient/*.sln
+client/DeepMirClient/*.userprefs
+client/DeepMirClient/*.pidb
+client/DeepMirClient/*.pdb
+client/DeepMirClient/*.mdb
+client/DeepMirClient/*.opendb
+client/DeepMirClient/*.VC.db
+client/DeepMirClient/*.csproj.user
+client/DeepMirClient/.vs/
+client/DeepMirClient/Assets/AssetStoreTools*
+client/DeepMirClient/Assets/Plugins/Editor/JetBrains*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp
+
+# Secrets / local
+.env
+.env.*
+*.pem
+*.key
+*.pfx

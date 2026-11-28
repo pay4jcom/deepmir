@@ -1,0 +1,18 @@
+[package]
+name = "deepmir-server"
+version = "0.1.0"
+edition = "2021"
+description = "DeepMir realtime combat server (UDP, 60Hz)"
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+bytes = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3
+panic = "abort"
